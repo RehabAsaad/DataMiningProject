@@ -97,48 +97,6 @@ Collaborative Filtering achieved the best recommendation performance among the e
 - Streamlit
 - Jupyter Notebook
 
-## Installation and Setup
-
-### 1. Clone the repository
-
-```bash
-git clone YOUR_REPOSITORY_URL
-cd Course-Recommendation-System
-```
-
-### 2. Install dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### 3. Run the Streamlit application
-
-```bash
-streamlit run app.py
-```
-
-## Project Structure
-
-```text
-Course-Recommendation-System/
-│
-├── app.py
-├── requirements.txt
-├── README.md
-├── .gitignore
-│
-├── notebooks/
-│   └── analysis.ipynb
-│
-├── data/
-│   └── dataset.csv
-│
-└── outputs/
-    └── visualizations/
-```
-
-*Note: The project structure may vary depending on the actual repository files.*
 
 ## Conclusion
 
